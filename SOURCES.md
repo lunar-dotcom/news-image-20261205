@@ -1,12 +1,19 @@
 # Sources — Saturday 5 December 2026
 
-Every story on the page was verified by web search on the morning of
-5 December 2026 (WIB). The day was still young in the west when this
-entry was built, so the 32 stories are a mix of: events confirmed or
-first reported on Saturday 5 December local time somewhere in the world
-(Asia-Pacific morning, overnight developments), and major events
-scheduled for Saturday 5 December 2026. Each entry below gives the
-source and its date evidence. Nothing was invented.
+Every story on the page was verified by web search on 5 December 2026
+(WIB). The day was still young in the west when this entry was built,
+so the 32 stories are a mix of: events confirmed or first reported on
+Saturday 5 December local time somewhere in the world (Asia-Pacific
+morning, overnight developments), and major events scheduled for
+Saturday 5 December 2026. Each entry below gives the source and its
+date evidence. Nothing was invented.
+
+**v2 update (Saturday afternoon, 5 Dec):** the four weakest briefs
+(Joshua Wong appeal, Japan atomic clocks, World Soil Day, the Gaia /
+Proxima c hint) were swapped for four fresher Saturday stories verified
+that afternoon — the Fujian tunnel fire, the Sarov blast, the New
+Zealand recount and the Waltz appointment (entries 20 and 27–29 below).
+The total stays at 32 stories / 12 scenes / six continents.
 
 ## Lead stories
 
@@ -98,10 +105,13 @@ source and its date evidence. Nothing was invented.
     hackers likely used an advanced AI tool in intrusions into CIA,
     FBI and Agriculture Department networks.
     https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/
-20. **Joshua Wong appeals** — AP, Hong Kong: Wong appealed his 10-year
-    national-security collusion sentence (filed 3 Dec, reported 4 Dec,
-    in 5 Dec roundups).
-    https://www.reflector.com/news/national/joshua-wong-appeals-his-10-year-prison-term-in-hong-kong-national-security-case/article_f099a6ad-6be1-59bb-89e3-3f5b523cef5f.html
+20. **Fujian tunnel fire kills 26** — China Daily Asia, published
+    **10:53, 5 Dec 2026**, updated 16:09 that day: a heavy semi-trailer
+    caught fire around midnight Saturday in the Jikeng Tunnel, Ningde,
+    Fujian (Shenhai Expressway); 26 people died and the driver was taken
+    into custody. Corroborated by AFP/state-media reports the same day.
+    https://www.chinadailyasia.com/hk/article/643769
+    https://www.southpunjabnews.com/2026/12/highway-tunnel-fire-in-china-kills-26.html
 21. **Jakarta urges calm** — Government Communications Agency chief
     Syahganda Nainggolan, in a statement cited **Saturday 5 Dec 2026**,
     urged calm after incidents in Kendari and Papua.
@@ -127,17 +137,24 @@ source and its date evidence. Nothing was invented.
     1,146,474 registered voters, seven candidates, marble-in-drum
     ballots; incumbent Adama Barrow seeks a third term.
     https://thepoint.gm/africa/gambia/headlines/dec-5-polls-who-will-be-gambias-choice-seven-candidates-one-presidency-as-gambians-prepare-to-decide-the-countrys-political-future-on-saturday
-27. **Japan atomic clocks** — Nikkei Asia, 4 Dec 22:47 UTC (**5 Dec
-    JST**): Japan plans a homegrown atomic-clock network for economic
-    security.
-    https://www.trendmoney.biz/news/asia
-28. **World Soil Day** — FAO: observed annually on **5 December**; 2026
-    theme "Tackle soil compaction, boost food production".
-    https://www.fao.org/world-soil-day/key-messages-2026/en
-29. **Planet next door?** — NYT science, listed **5 Dec**: newly
-    released data from ESA's deactivated Gaia spacecraft hints at
-    Proxima c, a possible planet around Proxima Centauri.
-    https://srihayavadhana.com/newsmriti/science/
+27. **Sarov blast kills five** — Reuters and CNN, reported Friday
+    evening / into **Saturday 5 Dec** roundups: five staff were killed
+    when a gunpowder charge self-detonated during conventional-munitions
+    work at the Sarov nuclear-weapons research centre (VNIIEF), about
+    400 km east of Moscow; radiation levels normal, no fissile material
+    involved.
+    https://www.reuters.com/world/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed-2026-12-04/
+    https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl?cid=external-feeds_iluminar_meta
+28. **NZ recount confirms Labour** — Reuters, **Sat 5 Dec 2026
+    04:38 UTC**: New Zealand's Electoral Commission said a judicial
+    recount confirmed Labour's Keiran McAnulty as winner in Wairarapa
+    (19,863 votes), a setback for National's government-formation hopes.
+    https://www.reuters.com/world/asia-pacific/recount-confirms-labour-winner-tightly-contested-nz-electorate-2026-12-05/
+29. **Waltz named press secretary** — Reuters, dated **5 Dec 2026**:
+    President Trump announced late Friday US time (Saturday in Asia)
+    that UN Ambassador Michael Waltz will become White House press
+    secretary starting 1 January 2027.
+    https://www.reuters.com/world/us/trump-appoints-michael-waltz-white-house-press-secretary-2026-12-05/
 30. **UFC in Riyadh** — UFC Fight Night, **Saturday 5 Dec 2026**:
     Israel Adesanya headlines against late replacement Roman Kopylov.
     https://www.ufc.com/news/updates-ufc-saudi-arabia

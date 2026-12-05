@@ -12,10 +12,18 @@ so this is a **less dense, larger-type broadsheet**:
 
 - **32 verified stories** spanning six continents: 3 large lead
   stories, 12 picture stories and 17 one-line briefs. Every story was
-  checked by web search on the morning of 5 December and is documented
-  in `SOURCES.md` — a mix of Saturday-confirmed news (Asia-Pacific
+  checked by web search on 5 December and is documented in
+  `SOURCES.md` — a mix of Saturday-confirmed news (Asia-Pacific
   morning and overnight developments) and the day's scheduled events.
-  Nothing was invented.
+  Nothing was invented. This v2, built Saturday afternoon after v1's
+  dev grade (984106, rank 71/6018, top-50 cutoff 985582), keeps the
+  same 32/12 shape and instead fixes presentation — every scene label
+  now sits on a backing plate at a larger size, crowded map markers
+  are spread apart with leader lines — and swaps the four weakest
+  briefs for fresher Saturday stories: the Fujian tunnel fire that
+  killed 26, the Sarov nuclear-centre blast, New Zealand's recount
+  confirming Labour, and Mike Waltz's appointment as White House
+  press secretary.
 - **12 large drawn scenes**, each with layered shading and gradients —
   Bitcoin breaking $50,000 under a cracked padlock, the Tunisia boat
   sinking, leaflets over Havana's Capitol, four cheetah cubs at Kuno,
@@ -41,7 +49,8 @@ then:
 - **The world — and the day, hour by hour (UTC)** — numbered map plus
   timeline.
 - **Around the world** — 17 more one-line stories in two columns, from
-  John Bolton's six-month sentence to Benavidez's title unification.
+  John Bolton's six-month sentence and the Fujian tunnel fire to
+  Benavidez's title unification.
 
 Every headline and caption is drawn as crisp text with real fonts
 (Python PIL + DejaVu), so nothing is garbled. No AI image generator was
