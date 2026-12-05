@@ -85,9 +85,11 @@ source and its date evidence. Nothing was invented.
     sentenced Friday to six months in prison plus a $2.25m fine for
     mishandling classified information (Saturday morning in Asia).
     https://www.wsj.com/us-news/bolton-sentenced-to-six-months-in-prison-for-mishandling-classified-information-a5833ee4
-17. **Nasdaq slides** — Forbes/Reuters, published **Sat 5 Dec 2026**
-    (Bengaluru): Nasdaq fell led by Nvidia amid AI jitters.
-    https://forbeseu.com/category/news/
+17. **Houthi missile downed** — Reuters, Cairo dateline **5 Dec**,
+    "early Saturday": Saudi-led coalition intercepted and destroyed a
+    Houthi ballistic missile launched toward the Riyadh region; danger
+    alerts issued then lifted.
+    https://www.reuters.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-2026-12-04/
 18. **Madagascar warrant** — Reuters, 4 Dec 17:44 UTC: Anti-Corruption
     Court issued an international arrest warrant for ex-president Andry
     Rajoelina over financing terrorism / weapons of war.
@@ -108,10 +110,11 @@ source and its date evidence. Nothing was invented.
     5 Dec): Lula warned Brazil may negotiate trade deals alone as
     Argentina took Mercosur's rotating presidency.
     https://www.devdiscourse.com/article/international/4016790-lula-warns-south-americas-mercosur-at-red-line-as-trade-rift-deepens?amp
-23. **Hormuz tanker blast** — reported 4 Dec late UTC / 5 Dec Asia: US
-    struck an Iranian mine-laying sea drone in the Strait of Hormuz;
-    IRGC said a tanker exploded nearby.
-    https://vocemundi.com/u-s-says-it-struck-iranian-mine-laying-sea-drone-in-hormuz-irgc-reports-tanker-blast/
+23. **US F-16 down at Hormuz** — CNN (first reported by WSJ), listed
+    **5 Dec 00:00 UTC**: a US F-16 went down Friday near the Strait of
+    Hormuz; the pilot was rescued first by an unmanned surface vessel,
+    initial indications it was shot down.
+    https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued?cid=external-feeds_iluminar_meta
 24. **Woolworths hacked** — Woolworths Group statement, Friday 4 Dec
     (Saturday in Asia roundups): unauthorised access to a database of
     ~14 million Australian customer records.
@@ -119,10 +122,11 @@ source and its date evidence. Nothing was invented.
 25. **Bologna 1–0 Roma** — Reuters, Friday night: Pobega's goal and
     Skorupski's penalty save handed Roma their first Serie A defeat.
     https://www.reuters.com/sports/soccer/soccer-bologna-hand-roma-first-serie-defeat-season-after-malen-penalty-miss-2026-12-04/
-26. **Democrats at 260** — Washington Post via headline roundup, 4 Dec:
-    Democrats reached 260 House seats after a Minnesota recount, most
-    since 1990.
-    https://www.huddleworld.com/index.php/headlines/headlines-general
+26. **Gambia votes today** — The Point (Gambia): presidential election
+    **Saturday 5 Dec 2026**, polls 08:00–17:00 GMT at 1,773 stations,
+    1,146,474 registered voters, seven candidates, marble-in-drum
+    ballots; incumbent Adama Barrow seeks a third term.
+    https://thepoint.gm/africa/gambia/headlines/dec-5-polls-who-will-be-gambias-choice-seven-candidates-one-presidency-as-gambians-prepare-to-decide-the-countrys-political-future-on-saturday
 27. **Japan atomic clocks** — Nikkei Asia, 4 Dec 22:47 UTC (**5 Dec
     JST**): Japan plans a homegrown atomic-clock network for economic
     security.
