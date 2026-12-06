@@ -2,18 +2,19 @@
 
 Every story on the page was verified by web search on 5 December 2026
 (WIB). The day was still young in the west when this entry was built,
-so the 32 stories are a mix of: events confirmed or first reported on
+so the 29 stories are a mix of: events confirmed or first reported on
 Saturday 5 December local time somewhere in the world (Asia-Pacific
 morning, overnight developments), and major events scheduled for
 Saturday 5 December 2026. Each entry below gives the source and its
 date evidence. Nothing was invented.
 
-**v2 update (Saturday afternoon, 5 Dec):** the four weakest briefs
-(Joshua Wong appeal, Japan atomic clocks, World Soil Day, the Gaia /
-Proxima c hint) were swapped for four fresher Saturday stories verified
-that afternoon — the Fujian tunnel fire, the Sarov blast, the New
-Zealand recount and the Waltz appointment (entries 20 and 27–29 below).
-The total stays at 32 stories / 12 scenes / six continents.
+**v3 update (re-entry):** this version returns to the clean,
+less-dense broadsheet presentation — no label plates over the scenes,
+captions only — and trims the page from 32 to 29 stories (the
+Woolworths hack, college finals and Benavidez briefs were dropped) so
+the remaining stories get more air. The 12 scenes, six continents and
+the fresher Saturday stories added in v2 (Fujian tunnel fire, Sarov
+blast, New Zealand recount, Waltz appointment) are all kept.
 
 ## Lead stories
 
@@ -86,7 +87,7 @@ The total stays at 32 stories / 12 scenes / six continents.
     Jamaica upset the USA in the semi-finals.
     https://www.concacaf.com/competitions/w-championship/news/jamaica-to-face-canada-in-2026-concacaf-w-championship-final
 
-## Around the world (17 briefs)
+## Around the world (14 briefs)
 
 16. **Bolton jailed** — WSJ: ex-national security adviser John Bolton
     sentenced Friday to six months in prison plus a $2.25m fine for
@@ -125,19 +126,15 @@ The total stays at 32 stories / 12 scenes / six continents.
     Hormuz; the pilot was rescued first by an unmanned surface vessel,
     initial indications it was shot down.
     https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued?cid=external-feeds_iluminar_meta
-24. **Woolworths hacked** — Woolworths Group statement, Friday 4 Dec
-    (Saturday in Asia roundups): unauthorised access to a database of
-    ~14 million Australian customer records.
-    https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html
-25. **Bologna 1–0 Roma** — Reuters, Friday night: Pobega's goal and
+24. **Bologna 1–0 Roma** — Reuters, Friday night: Pobega's goal and
     Skorupski's penalty save handed Roma their first Serie A defeat.
     https://www.reuters.com/sports/soccer/soccer-bologna-hand-roma-first-serie-defeat-season-after-malen-penalty-miss-2026-12-04/
-26. **Gambia votes today** — The Point (Gambia): presidential election
+25. **Gambia votes today** — The Point (Gambia): presidential election
     **Saturday 5 Dec 2026**, polls 08:00–17:00 GMT at 1,773 stations,
     1,146,474 registered voters, seven candidates, marble-in-drum
     ballots; incumbent Adama Barrow seeks a third term.
     https://thepoint.gm/africa/gambia/headlines/dec-5-polls-who-will-be-gambias-choice-seven-candidates-one-presidency-as-gambians-prepare-to-decide-the-countrys-political-future-on-saturday
-27. **Sarov blast kills five** — Reuters and CNN, reported Friday
+26. **Sarov blast kills five** — Reuters and CNN, reported Friday
     evening / into **Saturday 5 Dec** roundups: five staff were killed
     when a gunpowder charge self-detonated during conventional-munitions
     work at the Sarov nuclear-weapons research centre (VNIIEF), about
@@ -145,24 +142,16 @@ The total stays at 32 stories / 12 scenes / six continents.
     involved.
     https://www.reuters.com/world/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed-2026-12-04/
     https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl?cid=external-feeds_iluminar_meta
-28. **NZ recount confirms Labour** — Reuters, **Sat 5 Dec 2026
+27. **NZ recount confirms Labour** — Reuters, **Sat 5 Dec 2026
     04:38 UTC**: New Zealand's Electoral Commission said a judicial
     recount confirmed Labour's Keiran McAnulty as winner in Wairarapa
     (19,863 votes), a setback for National's government-formation hopes.
     https://www.reuters.com/world/asia-pacific/recount-confirms-labour-winner-tightly-contested-nz-electorate-2026-12-05/
-29. **Waltz named press secretary** — Reuters, dated **5 Dec 2026**:
+28. **Waltz named press secretary** — Reuters, dated **5 Dec 2026**:
     President Trump announced late Friday US time (Saturday in Asia)
     that UN Ambassador Michael Waltz will become White House press
     secretary starting 1 January 2027.
     https://www.reuters.com/world/us/trump-appoints-michael-waltz-white-house-press-secretary-2026-12-05/
-30. **UFC in Riyadh** — UFC Fight Night, **Saturday 5 Dec 2026**:
+29. **UFC in Riyadh** — UFC Fight Night, **Saturday 5 Dec 2026**:
     Israel Adesanya headlines against late replacement Roman Kopylov.
     https://www.ufc.com/news/updates-ufc-saudi-arabia
-31. **College finals day** — conference championship Saturday **5 Dec**:
-    Georgia v Texas (SEC), Indiana v UCLA (Big Ten), Miami v Wake
-    Forest among the slate.
-    https://www.tennessean.com/story/sports/college/2026/12/04/college-football-schedule-how-to-watch-conference-championship-tv-channel/93059306007/
-32. **Benavidez unifies** — **5 Dec 2026**, Glendale, Arizona: David
-    Benavidez (32–0) v Michal Cieslak (28–2) to unify three
-    cruiserweight belts.
-    https://www.fightmag.com/david-benavidez-cieslak-knows-his-life-can-change-in-one-night/
